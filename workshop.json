@@ -2,24 +2,6 @@
   "title": "1.6X Workshop",
   "items": [
     {
-      "id": "mp_liberation",
-      "type": "map",
-      "name": "Liberation",
-      "author": "1.6X (CoD4 port)",
-      "version": "54",
-      "description": "A Normandy village fought street by street: alleys, gardens, rooftops and a central square, rebuilt for CoD1 from the Call of Duty 4 map. Search & Destroy (two bomb sites), Team Deathmatch and Deathmatch. Build tool54.",
-      "folder": "main",
-      "file": "zz_mp_liberation.pk3",
-      "size": 188435424,
-      "sha256": "741c9e31b8bbdb12d45675da87eaae3b54fe7a615560efbd5b62ac1ced62b273",
-      "url": "https://github.com/cod1plus/workshop/releases/download/mp_liberation-54/zz_mp_liberation.pk3",
-      "play": {
-        "map": "mp_liberation",
-        "gametype": "dm"
-      },
-      "thumbnail": "thumbs/mp_liberation.jpg"
-    },
-    {
       "id": "mp_aim_rooms",
       "type": "map",
       "name": "Aim Rooms",
@@ -282,6 +264,24 @@
         "cod1x_minimap": "1"
       },
       "thumbnail": "thumbs/minimaps.jpg"
+    },
+    {
+      "id": "mp_liberation",
+      "type": "map",
+      "name": "Liberation",
+      "author": "1.6X (CoD4 port)",
+      "version": "62",
+      "description": "A Normandy village fought street by street: alleys, gardens, rooftops and a central square, rebuilt for CoD1 from the Call of Duty 4 map. Search & Destroy (two bomb sites), Team Deathmatch and Deathmatch. Build tool62.",
+      "folder": "main",
+      "file": "zz_mp_liberation.pk3",
+      "size": 178552082,
+      "sha256": "8a63420d80aa62286f9e2ca35972ee4677cbbaea189e57385295ecb1d3a9b9ad",
+      "url": "https://github.com/cod1plus/workshop/releases/download/mp_liberation-62/zz_mp_liberation.pk3",
+      "play": {
+        "map": "mp_liberation",
+        "gametype": "dm"
+      },
+      "thumbnail": "thumbs/mp_liberation.jpg"
     }
   ]
 }
